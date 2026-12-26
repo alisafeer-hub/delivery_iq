@@ -1,0 +1,14 @@
+# Model artifacts & saved pipelines
+artifacts/
+*.joblib
+
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
